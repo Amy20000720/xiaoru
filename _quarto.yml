@@ -1,0 +1,34 @@
+project:
+  type: website
+
+website:
+  title: "Personal Notebook"
+  site-url: "https://example.com"
+  navbar:
+    title: "Personal Notebook"
+    left:
+      - text: "About"
+        href: content/about.qmd
+      - text: "Projects"
+        href: content/projects.qmd
+      - text: "Blog / Notes"
+        href: blog/index.qmd
+      - text: "CV"
+        href: content/cv.qmd
+      - text: "Contact"
+        href: content/contact.qmd
+  page-footer:
+    left: "Built with Quarto"
+    right: "Notebook collage personal website"
+
+format:
+  html:
+    theme: custom.scss
+    toc: true
+    toc-depth: 2
+    smooth-scroll: true
+    link-external-newwindow: true
+    metadata:
+      description: "A personal website with an interactive notebook map."
+
+editor: source

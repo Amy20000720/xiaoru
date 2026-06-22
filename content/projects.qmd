@@ -1,0 +1,19 @@
+---
+title: "Projects"
+---
+
+## Selected Projects
+
+::: {.project-list}
+::: {.project-card}
+### Project One
+
+A short description of a project, why it matters, and what you built.
+:::
+
+::: {.project-card}
+### Project Two
+
+Another project summary. Replace these cards with your real work over time.
+:::
+:::

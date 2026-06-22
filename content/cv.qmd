@@ -1,0 +1,22 @@
+---
+title: "CV"
+---
+
+## Profile
+
+A concise professional summary goes here.
+
+## Experience
+
+- Role, Organization, Year - brief impact statement.
+
+## Education
+
+- Degree or program, Institution, Year.
+
+## Skills
+
+- Writing
+- Research
+- Design
+- Coding

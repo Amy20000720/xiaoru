@@ -1,0 +1,13 @@
+---
+title: "About"
+---
+
+## Hello
+
+This page is the place for a short biography, current focus, background, and the themes that connect your work.
+
+## What I Care About
+
+- Learning in public
+- Building useful projects
+- Keeping notes that compound over time

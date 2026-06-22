@@ -1,0 +1,11 @@
+---
+title: "Contact"
+---
+
+## Get in Touch
+
+Replace these placeholders with your preferred contact links.
+
+- Email: `you@example.com`
+- GitHub: `https://github.com/your-name`
+- LinkedIn: `https://linkedin.com/in/your-name`

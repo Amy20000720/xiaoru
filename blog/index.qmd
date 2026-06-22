@@ -1,0 +1,11 @@
+---
+title: "Blog / Notes"
+listing:
+  contents: "*.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  feed: true
+---
+
+Notes, essays, project logs, and things worth keeping.

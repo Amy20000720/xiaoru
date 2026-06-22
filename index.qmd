@@ -1,0 +1,59 @@
+---
+title: ""
+toc: false
+page-layout: full
+---
+
+```{=html}
+<section class="notebook-hero" aria-labelledby="site-title">
+  <div class="notebook-copy">
+    <p class="eyebrow">Personal notebook</p>
+    <h1 id="site-title">A small map of my work, notes, and projects.</h1>
+    <p class="intro">Choose a sticker on the notebook map to explore a section of the site.</p>
+  </div>
+
+  <nav class="notebook-map" aria-label="Main site sections">
+    <div class="paper-sheet sheet-left" aria-hidden="true"></div>
+    <div class="paper-sheet sheet-right" aria-hidden="true"></div>
+    <div class="tape tape-one" aria-hidden="true"></div>
+    <div class="tape tape-two" aria-hidden="true"></div>
+    <div class="doodle-line line-one" aria-hidden="true"></div>
+    <div class="doodle-line line-two" aria-hidden="true"></div>
+
+    <a class="map-sticker sticker-about" href="content/about.html" aria-label="Open About page">
+      <span class="pin"></span>
+      <span class="sticker-icon">About</span>
+      <strong>About</strong>
+      <small>Who I am</small>
+    </a>
+
+    <a class="map-sticker sticker-projects" href="content/projects.html" aria-label="Open Projects page">
+      <span class="pin"></span>
+      <span class="sticker-icon">Build</span>
+      <strong>Projects</strong>
+      <small>Things I make</small>
+    </a>
+
+    <a class="map-sticker sticker-blog" href="blog/index.html" aria-label="Open Blog and Notes page">
+      <span class="pin"></span>
+      <span class="sticker-icon">Notes</span>
+      <strong>Blog / Notes</strong>
+      <small>Writing and logs</small>
+    </a>
+
+    <a class="map-sticker sticker-cv" href="content/cv.html" aria-label="Open CV page">
+      <span class="pin"></span>
+      <span class="sticker-icon">CV</span>
+      <strong>CV</strong>
+      <small>Experience</small>
+    </a>
+
+    <a class="map-sticker sticker-contact" href="content/contact.html" aria-label="Open Contact page">
+      <span class="pin"></span>
+      <span class="sticker-icon">Mail</span>
+      <strong>Contact</strong>
+      <small>Say hello</small>
+    </a>
+  </nav>
+</section>
+```

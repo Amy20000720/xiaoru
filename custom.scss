@@ -1,0 +1,336 @@
+/*-- scss:defaults --*/
+$ink: #2f2a24;
+$paper: #fbf1dc;
+$paper-deep: #efe0be;
+$graph: #cad7c4;
+$sage: #8ca982;
+$clay: #bd7356;
+$blue: #6f95a8;
+$mustard: #d6aa45;
+$rose: #d9a1a0;
+$shadow: rgba(47, 42, 36, 0.18);
+
+$body-bg: #f6ead2;
+$body-color: $ink;
+$primary: $clay;
+$secondary: $sage;
+
+/*-- scss:rules --*/
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;650;750&display=swap");
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  color: $ink;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(255, 255, 255, 0.55), transparent 28%),
+    linear-gradient(135deg, #f8eed8 0%, #ead9b8 100%);
+}
+
+h1, h2, h3 {
+  font-family: "Fraunces", Georgia, serif;
+  letter-spacing: 0;
+}
+
+a {
+  color: #96533a;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.navbar {
+  background: rgba(251, 241, 220, 0.92);
+  border-bottom: 1px solid rgba(47, 42, 36, 0.15);
+  backdrop-filter: blur(12px);
+}
+
+.navbar-title,
+.nav-link {
+  color: $ink;
+  font-weight: 700;
+}
+
+.notebook-hero {
+  min-height: calc(100vh - 72px);
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(440px, 1.4fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+  padding: clamp(24px, 5vw, 72px);
+}
+
+.notebook-copy {
+  max-width: 540px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 0.78rem;
+  font-weight: 750;
+  color: #5c724f;
+}
+
+.notebook-copy h1 {
+  font-size: clamp(2.35rem, 5vw, 5rem);
+  line-height: 0.98;
+  margin: 0 0 20px;
+}
+
+.intro {
+  max-width: 34rem;
+  font-size: clamp(1rem, 1.6vw, 1.2rem);
+  line-height: 1.7;
+}
+
+.notebook-map {
+  position: relative;
+  min-height: 620px;
+  border-radius: 18px;
+  background:
+    linear-gradient(rgba(111, 149, 168, 0.16) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(111, 149, 168, 0.16) 1px, transparent 1px),
+    $paper;
+  background-size: 34px 34px;
+  box-shadow: 0 24px 70px $shadow, inset 0 0 0 1px rgba(47, 42, 36, 0.08);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.notebook-map::before {
+  content: "";
+  position: absolute;
+  inset: 24px;
+  border: 2px dashed rgba(47, 42, 36, 0.16);
+  border-radius: 14px;
+  pointer-events: none;
+}
+
+.paper-sheet,
+.tape,
+.doodle-line {
+  position: absolute;
+  pointer-events: none;
+}
+
+.paper-sheet {
+  background: rgba(255, 252, 243, 0.8);
+  box-shadow: 0 16px 28px rgba(47, 42, 36, 0.12);
+}
+
+.sheet-left {
+  width: 32%;
+  height: 42%;
+  left: 8%;
+  top: 12%;
+  transform: rotate(-6deg);
+}
+
+.sheet-right {
+  width: 36%;
+  height: 36%;
+  right: 9%;
+  bottom: 12%;
+  transform: rotate(5deg);
+}
+
+.tape {
+  width: 98px;
+  height: 30px;
+  background: rgba(214, 170, 69, 0.42);
+  border: 1px solid rgba(47, 42, 36, 0.08);
+}
+
+.tape-one {
+  left: 19%;
+  top: 9%;
+  transform: rotate(-13deg);
+}
+
+.tape-two {
+  right: 17%;
+  bottom: 39%;
+  transform: rotate(10deg);
+}
+
+.doodle-line {
+  height: 3px;
+  border-radius: 999px;
+  background: rgba(47, 42, 36, 0.24);
+}
+
+.line-one {
+  width: 24%;
+  left: 38%;
+  top: 31%;
+  transform: rotate(18deg);
+}
+
+.line-two {
+  width: 18%;
+  left: 34%;
+  bottom: 26%;
+  transform: rotate(-18deg);
+}
+
+.map-sticker {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  gap: 6px;
+  width: clamp(132px, 16vw, 190px);
+  min-height: 136px;
+  padding: 18px;
+  color: $ink;
+  text-decoration: none;
+  background: #fff8e9;
+  border: 2px solid rgba(47, 42, 36, 0.16);
+  border-radius: 10px;
+  box-shadow: 0 12px 22px rgba(47, 42, 36, 0.16);
+  transform: rotate(var(--tilt));
+  transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease, outline-color 180ms ease;
+}
+
+.map-sticker:hover,
+.map-sticker:focus-visible {
+  transform: rotate(0deg) translateY(-8px);
+  box-shadow: 0 22px 34px rgba(47, 42, 36, 0.22);
+  border-color: rgba(47, 42, 36, 0.34);
+}
+
+.map-sticker:focus-visible {
+  outline: 4px solid rgba(111, 149, 168, 0.92);
+  outline-offset: 5px;
+}
+
+.map-sticker strong {
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 1.35rem;
+}
+
+.map-sticker small {
+  color: rgba(47, 42, 36, 0.72);
+  font-weight: 650;
+}
+
+.sticker-icon {
+  display: inline-grid;
+  place-items: center;
+  min-height: 46px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fffaf0;
+  font-weight: 800;
+  width: fit-content;
+}
+
+.pin {
+  position: absolute;
+  top: 9px;
+  right: 12px;
+  width: 13px;
+  height: 13px;
+  border-radius: 50%;
+  background: $clay;
+  box-shadow: 0 2px 0 rgba(47, 42, 36, 0.22);
+}
+
+.sticker-about {
+  --accent: #{$rose};
+  --tilt: -5deg;
+  left: 10%;
+  top: 24%;
+}
+
+.sticker-projects {
+  --accent: #{$clay};
+  --tilt: 4deg;
+  left: 39%;
+  top: 13%;
+}
+
+.sticker-blog {
+  --accent: #{$blue};
+  --tilt: -3deg;
+  right: 10%;
+  top: 27%;
+}
+
+.sticker-cv {
+  --accent: #{$mustard};
+  --tilt: 5deg;
+  left: 26%;
+  bottom: 13%;
+}
+
+.sticker-contact {
+  --accent: #{$sage};
+  --tilt: -4deg;
+  right: 22%;
+  bottom: 12%;
+}
+
+.project-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 18px;
+}
+
+.project-card {
+  padding: 20px;
+  border: 1px solid rgba(47, 42, 36, 0.14);
+  border-radius: 10px;
+  background: rgba(255, 248, 233, 0.76);
+  box-shadow: 0 12px 24px rgba(47, 42, 36, 0.08);
+}
+
+@media (max-width: 960px) {
+  .notebook-hero {
+    grid-template-columns: 1fr;
+    padding: 24px;
+  }
+
+  .notebook-map {
+    min-height: 760px;
+  }
+}
+
+@media (min-width: 641px) and (max-width: 1120px) {
+  .sticker-cv {
+    left: 16%;
+    bottom: 10%;
+  }
+
+  .sticker-contact {
+    right: 10%;
+    bottom: 24%;
+  }
+}
+
+@media (max-width: 640px) {
+  .notebook-hero {
+    padding: 18px;
+  }
+
+  .notebook-map {
+    display: grid;
+    gap: 14px;
+    min-height: 0;
+    padding: 34px 18px;
+  }
+
+  .notebook-map::before,
+  .paper-sheet,
+  .tape,
+  .doodle-line {
+    display: none;
+  }
+
+  .map-sticker {
+    position: relative;
+    inset: auto;
+    width: auto;
+    min-height: 118px;
+    transform: rotate(var(--tilt));
+  }
+}
